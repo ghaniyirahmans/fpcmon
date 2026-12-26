@@ -41,7 +41,7 @@ Requirements: Fedora (tested on 45), KDE Plasma/plasmalogin, the 10a5:9800
 sensor, sudo access, and internet (or a local `r1slm02w.zip`).
 
 ```bash
-git clone https://github.com/ghaniyyrahmans/fpcmon.git
+git clone https://github.com/ghaniyirahmans/fpcmon.git
 cd fpcmon
 
 sudo ./install.sh                 # install the CLI + support files
